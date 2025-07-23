@@ -1,3 +1,6 @@
+## https://devopscube.com/jenkins-architecture-explained/
+
+
 # Jenkins -
 
 ## What is the latest version of Jenkins ?
