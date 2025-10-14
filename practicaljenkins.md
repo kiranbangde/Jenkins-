@@ -9,6 +9,9 @@
   Host : IP of Agent 
   credential : Agent ki key 
   master private key paste to jenkins master 
+  chmod 700 ~/.ssh
+  chmod 600 ~/.ssh/authorized_keys
+
 
   ## credential 
 
