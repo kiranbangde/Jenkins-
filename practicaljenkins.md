@@ -23,6 +23,9 @@
 
 ## After creation 0f NODE you have to add public key in the jenkins-agent. 
 
+GO to the democicid (job pipeline you made) change something in pipeline and build after that . 
+go to the jenkins agent --> /home/ubuntu/ --> workspace folder will be created where you can find the folders(whatever name you given is created)
+
 
 
 
