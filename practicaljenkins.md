@@ -1,5 +1,7 @@
 ## Creation of nodes :
 
+<img width="1027" height="492" alt="image" src="https://github.com/user-attachments/assets/13d04715-8e37-47ae-9602-dfa489b87739" />
+
 ## Label is IMP : (name it well)
 
 <img width="1858" height="832" alt="image" src="https://github.com/user-attachments/assets/4801dd08-c17d-413c-addd-b8b2ffb271b2" />
