@@ -94,6 +94,42 @@ pipeline{
 ````
 <img width="1738" height="202" alt="image" src="https://github.com/user-attachments/assets/423150ea-268b-46de-a163-ea4c2a0a3f73" />
 
+## deploy step 
+````
+pipeline{
+    agent { label "vinod"}
+    stages{
+        stage("code"){
+            steps{
+                echo "whoami"
+                echo "this is cloning code"
+                git url: "https://github.com/kirandhurve18/django-notes-app.git" , branch: "main"
+                echo "git clone successfull"
+            }
+        }
+        
+        stage("build"){
+            steps{
+                echo "this is building a code"
+                sh "docker build -t notes-app:latest ."
+            }
+        }
+        stage("Test"){
+            steps{
+                echo "this is testing a code"
+            }
+        }
+        stage("deploy"){
+            steps{
+                echo "this is deploying a code"
+                sh "docker run -d -p 8000:8000 notes-app:latest"
+                
+            }
+        }
+    }
+}
+````
+
 
 
 
