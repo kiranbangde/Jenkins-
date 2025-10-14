@@ -26,6 +26,8 @@
 GO to the democicid (job pipeline you made) change something in pipeline and build after that . 
 go to the jenkins agent --> /home/ubuntu/ --> workspace folder will be created where you can find the folders(whatever name you given is created)
 
+<img width="948" height="418" alt="image" src="https://github.com/user-attachments/assets/35541ee0-2c00-4d81-88e8-d52270142009" />
+
 
 
 
