@@ -28,6 +28,40 @@ go to the jenkins agent --> /home/ubuntu/ --> workspace folder will be created w
 
 <img width="948" height="418" alt="image" src="https://github.com/user-attachments/assets/35541ee0-2c00-4d81-88e8-d52270142009" />
 
+## Making another pipeline for a django-notes-app 
+## Testing pipeline :
+````
+pipeline for that :
+pipeline{
+    agent { label "vinod"}
+    stages{
+        stage("code"){
+            steps{
+                echo "this is cloning code"
+            }
+        }
+        
+        stage("build"){
+            steps{
+                echo "this is building a code"
+            }
+        }
+        stage("Test"){
+            steps{
+                echo "this is testing a code"
+            }
+        }
+        stage("deploy"){
+            steps{
+                echo "this is deploying a code"
+ 
+            }
+        }
+    }
+}
+
+````
+
 
 
 
