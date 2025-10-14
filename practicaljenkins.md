@@ -61,6 +61,37 @@ pipeline{
 }
 
 ````
+````
+pipeline{
+    agent { label "vinod"}
+    stages{
+        stage("code"){
+            steps{
+                echo "this is cloning code"
+                git url: "https://github.com/kirandhurve18/django-notes-app.git" , branch: "main"
+                echo "git clone successfull"
+            }
+        }
+        
+        stage("build"){
+            steps{
+                echo "this is building a code"
+            }
+        }
+        stage("Test"){
+            steps{
+                echo "this is testing a code"
+            }
+        }
+        stage("deploy"){
+            steps{
+                echo "this is deploying a code"
+                
+            }
+        }
+    }
+}
+````
 
 
 
