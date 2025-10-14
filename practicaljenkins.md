@@ -18,6 +18,7 @@
 
 <img width="1662" height="645" alt="image" src="https://github.com/user-attachments/assets/d7fd110b-7d33-43cc-9db3-b68f609c5f3d" />
 
+After creation you have to add public key in the jenkins-agent. 
 
 
 
